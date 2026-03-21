@@ -3,11 +3,11 @@ I'm a Front-End Developer (React, HTML, CSS, JS), Back-End Developer (Django, No
 
 ## Tech Stack
 - 🚀 Multi-disciplinary Developer & Designer
-- 🌐 **Front-End**: HTML, CSS, JavaScript, React
-- ⚙️ **Back-End**: Django, Node.js
+- 🌐 **Front-End**: HTML, CSS, JavaScript, React, Nextjs
+- ⚙️ **Back-End**: Django, Node.js, Fastapi, Restfulapi
 - 📱 **Mobile**: Flutter, React Native
 - 🎨 **Design**: Figma, Adobe XD, Photoshop, Illustrator
-- 🐍 **Other**: Python, C#, C, C++, Git
+- 🐍 **Other**: Python, C#, C, C++, Git,Github, Docker
 - 📚 Passionate about coding, design, and teaching digital skills.
 
 
