@@ -1,14 +1,18 @@
- # Hi, I'm Nehemiah👋
-I'm a Front-End Developer (React, HTML, CSS, JS), Back-End Developer (Django, Node.js), Mobile Developer (Flutter, React Native), UI/UX Designer (Figma, Adobe XD), and Graphic Designer (Photoshop, Illustrator). I also teach coding and design.
+### Nehemiah Yusuf
+**Team Lead & Applied AI Product Engineer**
 
-## Tech Stack
-- 🚀 Multi-disciplinary Developer & Designer
-- 🌐 **Front-End**: HTML, CSS, JavaScript, React, Nextjs
-- ⚙️ **Back-End**: Django, Node.js, Fastapi, Restfulapi
-- 📱 **Mobile**: Flutter, React Native
-- 🎨 **Design**: Figma, Adobe XD, Photoshop, Illustrator
-- 🐍 **Other**: Python, C#, C, C++, Git,Github, Docker
-- 📚 Passionate about coding, design, and teaching digital skills.
+I lead engineering teams and build production web, mobile, and applied AI systems—focusing on clean architecture, secure APIs, and shipping software that holds up outside of demos.
 
+#### Core Stack
+- **Mobile & Web:** React Native, Flutter, React, Next.js, TypeScript
+- **Backend & Data:** Python, FastAPI, Django, Node.js, PostgreSQL, Supabase
+- **Applied AI & Security:** scikit-learn, LLM/ML production pipelines, encryption & API security
+- **Workflow & Infra:** Git, GitHub Actions, Docker, Vercel, Render
 
-📩 Reach out: email: nehechiwar@gmail.com | LinkedIn : https://www.linkedin.com/in/nehemiah-yusuf-2bb2aa226?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+#### What I Focus On
+- Architecting cross-platform fintech and product systems end-to-end
+- Integrating applied AI workflows into real web and mobile interfaces
+- Leading sprint execution, code quality, and reliable backend migrations
+
+#### Connect
+[Portfolio](https://nehemiahyusuf.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nehemiah-yusuf) · [Email](mailto:nehechiwar@gmail.com)
